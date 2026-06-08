@@ -1,0 +1,31 @@
+.cabecalho{
+
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    
+
+}
+
+.titulo{
+
+    background: linear-gradient(to right, #5865f2 37%, #7c3aed 50%, #da00fc 100%);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Compatibilidade */
+  background-clip: text;
+  color: transparent;
+
+}
+
+.login{
+
+    color: black;
+    display: flex;
+    flex-direction: row-reverse;
+
+};
+
+
